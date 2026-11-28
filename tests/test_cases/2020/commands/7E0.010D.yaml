@@ -14,3 +14,8 @@ test_cases:
   response: |-
     7E81008410D1B008008
     7E8210013AAAAAAAAAA
+- expected_values:
+    VSS: 72
+  response: |-
+    7E81008410D48008008
+    7E8210013AAAAAAAAAA
