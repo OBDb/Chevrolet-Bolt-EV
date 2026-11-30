@@ -7,5 +7,5 @@ test_cases:
     BOLT_HVBAT_CMU58_VOLT: 3.35935
   response: 7EF0562421AABFF
 - expected_values:
-    BOLT_HVBAT_CMU58_VOLT: 4.1606
-  response: 7EF0562421AD505
+    BOLT_HVBAT_CMU58_VOLT: 4.18555
+  response: 7EF0562421AD64C
