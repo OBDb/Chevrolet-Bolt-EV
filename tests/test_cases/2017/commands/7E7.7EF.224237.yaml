@@ -7,5 +7,5 @@ test_cases:
     BOLT_HVBAT_CMU87_VOLT: 3.35935
   response: 7EF05624237ABFF
 - expected_values:
-    BOLT_HVBAT_CMU87_VOLT: 4.16121
-  response: 7EF05624237D50D
+    BOLT_HVBAT_CMU87_VOLT: 4.1825
+  response: 7EF05624237D624
