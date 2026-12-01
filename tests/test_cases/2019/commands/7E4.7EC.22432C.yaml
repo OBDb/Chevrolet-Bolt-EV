@@ -1,0 +1,17 @@
+command_id: 7E4.7EC.22432C
+test_cases:
+- expected_values:
+    BOLT_BAT_CELL_MAX: 16
+  response: 7EC0462432C10
+- expected_values:
+    BOLT_BAT_CELL_MAX: 25
+  response: 7EC0462432C19
+- expected_values:
+    BOLT_BAT_CELL_MAX: 45
+  response: 7EC0462432C2D
+- expected_values:
+    BOLT_BAT_CELL_MAX: 47
+  response: 7EC0462432C2F
+- expected_values:
+    BOLT_BAT_CELL_MAX: 76
+  response: 7EC0462432C4C

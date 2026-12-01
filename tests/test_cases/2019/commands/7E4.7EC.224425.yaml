@@ -1,0 +1,5 @@
+command_id: 7E4.7EC.224425
+test_cases:
+- expected_values:
+    BOLT_CHARGER_DC_PORT_T: 18
+  response: 7EC046244253A

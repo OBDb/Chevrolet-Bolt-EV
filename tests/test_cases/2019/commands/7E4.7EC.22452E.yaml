@@ -1,0 +1,11 @@
+command_id: 7E4.7EC.22452E
+test_cases:
+- expected_values:
+    BOLT_CHARGER_DC_OUTPUT: 63.52941
+  response: 7EC0462452EA2
+- expected_values:
+    BOLT_CHARGER_DC_OUTPUT: 63.92157
+  response: 7EC0462452EA3
+- expected_values:
+    BOLT_CHARGER_DC_OUTPUT: 64.31373
+  response: 7EC0462452EA4

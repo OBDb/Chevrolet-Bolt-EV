@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.2228CB
+test_cases:
+- expected_values:
+    BOLT_MOTOR_T: 43
+  response: 7E9046228CB53
+- expected_values:
+    BOLT_MOTOR_T: 44
+  response: 7E9046228CB54
+- expected_values:
+    BOLT_MOTOR_T: 45
+  response: 7E9046228CB55

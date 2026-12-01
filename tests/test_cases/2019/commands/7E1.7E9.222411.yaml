@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222411
+test_cases:
+- expected_values:
+    BOLT_BAT_PACK_ST_CHG_RAW_2: 27.84314
+  response: '7E90462241147'
+- expected_values:
+    BOLT_BAT_PACK_ST_CHG_RAW_2: 28.23529
+  response: '7E90462241148'

@@ -1,0 +1,14 @@
+command_id: 7E4.7EC.22432D
+test_cases:
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 336.96
+  response: 7EC0562432D0288
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 339.56
+  response: 7EC0562432D028D
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 340.08
+  response: 7EC0562432D028E
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 341.12
+  response: 7EC0562432D0290

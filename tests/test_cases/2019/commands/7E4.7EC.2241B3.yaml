@@ -1,0 +1,20 @@
+command_id: 7E4.7EC.2241B3
+test_cases:
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 600
+  response: 7EC056241B30258
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 1500
+  response: 7EC056241B305DC
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 1600
+  response: 7EC056241B30640
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 2100
+  response: 7EC056241B30834
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 2399
+  response: 7EC056241B3095F
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 2800
+  response: 7EC056241B30AF0

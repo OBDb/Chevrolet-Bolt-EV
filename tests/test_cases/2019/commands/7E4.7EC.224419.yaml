@@ -1,0 +1,11 @@
+command_id: 7E4.7EC.224419
+test_cases:
+- expected_values:
+    BOLT_MOTOR_CTRL_MODULE_V: 166.01
+  response: 7EC0562441904FD
+- expected_values:
+    BOLT_MOTOR_CTRL_MODULE_V: 167.96
+  response: 7EC05624419050C
+- expected_values:
+    BOLT_MOTOR_CTRL_MODULE_V: 170.04
+  response: 7EC05624419051C

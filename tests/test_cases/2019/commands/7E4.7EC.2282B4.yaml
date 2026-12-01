@@ -1,0 +1,26 @@
+command_id: 7E4.7EC.2282B4
+test_cases:
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 0
+  response: 7EC056282B40000
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 973
+  response: 7EC056282B403CD
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 985
+  response: 7EC056282B403D9
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 994
+  response: 7EC056282B403E2
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 995
+  response: 7EC056282B403E3
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 999
+  response: 7EC056282B403E7
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 1246
+  response: 7EC056282B404DE
+- expected_values:
+    BOLT_CABIN_AC_COMP_SPD_CMD: 1248
+  response: 7EC056282B404E0

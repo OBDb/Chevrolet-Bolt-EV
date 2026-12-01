@@ -1,0 +1,29 @@
+command_id: 7E1.7E9.222885
+test_cases:
+- expected_values:
+    BOLT_HIGH_V_MG_V: 337.89
+  response: 7E90562288583FD
+- expected_values:
+    BOLT_HIGH_V_MG_V: 338.81
+  response: '7E9056228858459'
+- expected_values:
+    BOLT_HIGH_V_MG_V: 340.17
+  response: 7E90562288584E1
+- expected_values:
+    BOLT_HIGH_V_MG_V: 340.19
+  response: 7E90562288584E3
+- expected_values:
+    BOLT_HIGH_V_MG_V: 340.48
+  response: '7E9056228858500'
+- expected_values:
+    BOLT_HIGH_V_MG_V: 340.49
+  response: '7E9056228858501'
+- expected_values:
+    BOLT_HIGH_V_MG_V: 340.81
+  response: '7E9056228858521'
+- expected_values:
+    BOLT_HIGH_V_MG_V: 340.98
+  response: '7E9056228858532'
+- expected_values:
+    BOLT_HIGH_V_MG_V: 341
+  response: '7E9056228858534'

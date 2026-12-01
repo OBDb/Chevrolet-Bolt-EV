@@ -1,0 +1,32 @@
+command_id: 7E7.7EF.2240D4
+test_cases:
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: 3.8
+  response: 7EF056240D4004C
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -44.9
+  response: 7EF056240D4FC7E
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -7.65
+  response: 7EF056240D4FF67
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -6.8
+  response: 7EF056240D4FF78
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -6.55
+  response: 7EF056240D4FF7D
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -5.9
+  response: 7EF056240D4FF8A
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -5.65
+  response: 7EF056240D4FF8F
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -5.2
+  response: 7EF056240D4FF98
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -2.05
+  response: 7EF056240D4FFD7
+- expected_values:
+    BOLT_BAT_PACK_CURRENT_HD: -0.4
+  response: 7EF056240D4FFF8

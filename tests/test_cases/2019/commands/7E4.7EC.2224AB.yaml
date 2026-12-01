@@ -1,0 +1,32 @@
+command_id: 7E4.7EC.2224AB
+test_cases:
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6778
+  response: 7EC056224AB0D3D
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6808
+  response: 7EC056224AB0D4C
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6840
+  response: 7EC056224AB0D5C
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6868
+  response: 7EC056224AB0D6A
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6902
+  response: 7EC056224AB0D7B
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6932
+  response: 7EC056224AB0D8A
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6964
+  response: 7EC056224AB0D9A
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 6994
+  response: 7EC056224AB0DA9
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 7024
+  response: 7EC056224AB0DB8
+- expected_values:
+    BOLT_CHARGER_SYSTEM: 7054
+  response: 7EC056224AB0DC7

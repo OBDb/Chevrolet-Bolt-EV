@@ -1,0 +1,17 @@
+command_id: 7E7.7EF.2244B9
+test_cases:
+- expected_values:
+    BOLT_BAT_CELL_AVG_V_2: 3.518
+  response: 7EF056244B96DF0
+- expected_values:
+    BOLT_BAT_CELL_AVG_V_2: 3.53775
+  response: 7EF056244B96E8E
+- expected_values:
+    BOLT_BAT_CELL_AVG_V_2: 3.53938
+  response: 7EF056244B96E9B
+- expected_values:
+    BOLT_BAT_CELL_AVG_V_2: 3.54088
+  response: 7EF056244B96EA7
+- expected_values:
+    BOLT_BAT_CELL_AVG_V_2: 3.54238
+  response: 7EF056244B96EB3

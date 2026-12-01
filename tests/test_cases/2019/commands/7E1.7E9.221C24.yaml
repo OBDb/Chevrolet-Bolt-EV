@@ -1,0 +1,32 @@
+command_id: 7E1.7E9.221C24
+test_cases:
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 337.09
+  response: 7E905621C2483AD
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 339.51
+  response: 7E905621C24849F
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.1
+  response: 7E905621C2484DA
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.23
+  response: 7E905621C2484E7
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.36
+  response: 7E905621C2484F4
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.43
+  response: 7E905621C2484FB
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.55
+  response: 7E905621C248507
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.57
+  response: 7E905621C248509
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.58
+  response: 7E905621C24850A
+- expected_values:
+    BOLT_HIGH_V_CIRCUIT_HPCM: 340.96
+  response: 7E905621C248530

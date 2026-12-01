@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221564
+test_cases:
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 60
+  response: 7E8046215643C
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 61
+  response: 7E8046215643D
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 62
+  response: 7E8046215643E
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 71
+  response: '7E80462156447'
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 73
+  response: '7E80462156449'
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 75
+  response: 7E8046215644B
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 80
+  response: '7E80462156450'
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 82
+  response: '7E80462156452'
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 83
+  response: '7E80462156453'
+- expected_values:
+    BOLT_CABIN_AC_HIGH_SIDE_P: 90
+  response: 7E8046215645A

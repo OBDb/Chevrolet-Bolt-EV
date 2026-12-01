@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.2233C7
+test_cases:
+- expected_values:
+    BOLT_INTERNAL_MODE_SWITCH_5: 41
+  response: 7E9046233C729
+- expected_values:
+    BOLT_INTERNAL_MODE_SWITCH_5: 42
+  response: 7E9046233C72A
+- expected_values:
+    BOLT_INTERNAL_MODE_SWITCH_5: 98
+  response: 7E9046233C762
