@@ -1,0 +1,11 @@
+command_id: 7E4.7EC.22451E
+test_cases:
+- expected_values:
+    BOLT_CABIN_BLOWER_MOTOR: 40.78431
+  response: 7EC0462451E68
+- expected_values:
+    BOLT_CABIN_BLOWER_MOTOR: 41.96078
+  response: 7EC0462451E6B
+- expected_values:
+    BOLT_CABIN_BLOWER_MOTOR: 42.7451
+  response: 7EC0462451E6D

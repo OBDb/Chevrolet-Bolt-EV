@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.2228E4
+test_cases:
+- expected_values:
+    BOLT_MOTOR_PHASE_W: 0.2
+  response: 7E9056228E40005
+- expected_values:
+    BOLT_MOTOR_PHASE_W: 0.64
+  response: 7E9056228E40010
+- expected_values:
+    BOLT_MOTOR_PHASE_W: 13.24
+  response: 7E9056228E4014B
+- expected_values:
+    BOLT_MOTOR_PHASE_W: -9.36
+  response: 7E9056228E4FF16
+- expected_values:
+    BOLT_MOTOR_PHASE_W: -7.2
+  response: 7E9056228E4FF4C
+- expected_values:
+    BOLT_MOTOR_PHASE_W: -5.84
+  response: 7E9056228E4FF6E
+- expected_values:
+    BOLT_MOTOR_PHASE_W: -4.56
+  response: 7E9056228E4FF8E
+- expected_values:
+    BOLT_MOTOR_PHASE_W: -1.56
+  response: 7E9056228E4FFD9

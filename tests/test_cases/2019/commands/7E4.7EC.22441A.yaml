@@ -1,0 +1,11 @@
+command_id: 7E4.7EC.22441A
+test_cases:
+- expected_values:
+    BOLT_MOTOR_CTRL_MODULE_NEGATIVE_V: 167.96
+  response: 7EC0562441A050C
+- expected_values:
+    BOLT_MOTOR_CTRL_MODULE_NEGATIVE_V: 170.04
+  response: 7EC0562441A051C
+- expected_values:
+    BOLT_MOTOR_CTRL_MODULE_NEGATIVE_V: 171.99
+  response: 7EC0562441A052B

@@ -1,0 +1,32 @@
+command_id: 7E1.7E9.2228CF
+test_cases:
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 168.19
+  response: 7E9056228CF41B3
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 169.39
+  response: 7E9056228CF422B
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 169.97
+  response: 7E9056228CF4265
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 170.71
+  response: 7E9056228CF42AF
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 170.94
+  response: 7E9056228CF42C6
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 171.16
+  response: 7E9056228CF42DC
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 171.5
+  response: 7E9056228CF42FE
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 171.87
+  response: 7E9056228CF4323
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 171.97
+  response: 7E9056228CF432D
+- expected_values:
+    BOLT_MOTOR_CONTROLLER_V: 172.57
+  response: 7E9056228CF4369

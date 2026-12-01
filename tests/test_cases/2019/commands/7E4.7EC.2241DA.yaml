@@ -1,0 +1,14 @@
+command_id: 7E4.7EC.2241DA
+test_cases:
+- expected_values:
+    BOLT_HIGH_V_INVERTER_V_LD: 338
+  response: 7EC056241DA028A
+- expected_values:
+    BOLT_HIGH_V_INVERTER_V_LD: 339.04
+  response: 7EC056241DA028C
+- expected_values:
+    BOLT_HIGH_V_INVERTER_V_LD: 340.08
+  response: 7EC056241DA028E
+- expected_values:
+    BOLT_HIGH_V_INVERTER_V_LD: 342.16
+  response: 7EC056241DA0292

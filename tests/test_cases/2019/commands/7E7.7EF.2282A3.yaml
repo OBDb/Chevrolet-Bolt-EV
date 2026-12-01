@@ -1,0 +1,8 @@
+command_id: 7E7.7EF.2282A3
+test_cases:
+- expected_values:
+    BOLT_BAT_PACK_TERMINAL_V: 338
+  response: 7EF046282A3A9
+- expected_values:
+    BOLT_BAT_PACK_TERMINAL_V: 340
+  response: 7EF046282A3AA

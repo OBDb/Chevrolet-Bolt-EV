@@ -1,0 +1,32 @@
+command_id: 7E4.7EC.2224AC
+test_cases:
+- expected_values:
+    BOLT_BAT_THERMAL: 63754
+  response: 7EC056224AC7C85
+- expected_values:
+    BOLT_BAT_THERMAL: 63786
+  response: 7EC056224AC7C95
+- expected_values:
+    BOLT_BAT_THERMAL: 63818
+  response: 7EC056224AC7CA5
+- expected_values:
+    BOLT_BAT_THERMAL: 63846
+  response: 7EC056224AC7CB3
+- expected_values:
+    BOLT_BAT_THERMAL: 63872
+  response: 7EC056224AC7CC0
+- expected_values:
+    BOLT_BAT_THERMAL: 63904
+  response: 7EC056224AC7CD0
+- expected_values:
+    BOLT_BAT_THERMAL: 63934
+  response: 7EC056224AC7CDF
+- expected_values:
+    BOLT_BAT_THERMAL: 63964
+  response: 7EC056224AC7CEE
+- expected_values:
+    BOLT_BAT_THERMAL: 63996
+  response: 7EC056224AC7CFE
+- expected_values:
+    BOLT_BAT_THERMAL: 64026
+  response: 7EC056224AC7D0D

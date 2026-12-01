@@ -1,0 +1,11 @@
+command_id: 7E4.7EC.224329
+test_cases:
+- expected_values:
+    BOLT_BAT_CELL_MIN_V: 3.4998
+  response: 7EC0562432916C9
+- expected_values:
+    BOLT_BAT_CELL_MIN_V: 3.5202
+  response: 7EC0562432916EB
+- expected_values:
+    BOLT_BAT_CELL_MIN_V: 3.54
+  response: 7EC05624329170C
