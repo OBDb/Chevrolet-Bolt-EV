@@ -10,5 +10,5 @@ test_cases:
     BOLT_HVBAT_CMU14_VOLT: 3.4181
   response: 7EF0562418EAF01
 - expected_values:
-    BOLT_HVBAT_CMU14_VOLT: 4.18059
-  response: 7EF0562418ED60B
+    BOLT_HVBAT_CMU14_VOLT: 4.17998
+  response: 7EF0562418ED603
