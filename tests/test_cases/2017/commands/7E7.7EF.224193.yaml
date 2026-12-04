@@ -4,11 +4,11 @@ test_cases:
     BOLT_HVBAT_CMU19_VOLT: 3.18746
   response: 7EF05624193A332
 - expected_values:
+    BOLT_HVBAT_CMU19_VOLT: 3.28122
+  response: 7EF05624193A7FF
+- expected_values:
     BOLT_HVBAT_CMU19_VOLT: 3.4181
   response: 7EF05624193AF01
-- expected_values:
-    BOLT_HVBAT_CMU19_VOLT: 3.43748
-  response: 7EF05624193AFFF
 - expected_values:
     BOLT_HVBAT_CMU19_VOLT: 4.18059
   response: 7EF05624193D60B
