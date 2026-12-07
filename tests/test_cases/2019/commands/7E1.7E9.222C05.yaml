@@ -4,6 +4,12 @@ test_cases:
     BOLT_TRANS_FLUID_PMP_AUX: 0
   response: 7E904622C0500
 - expected_values:
+    BOLT_TRANS_FLUID_PMP_AUX: 22.35294
+  response: 7E904622C0539
+- expected_values:
+    BOLT_TRANS_FLUID_PMP_AUX: 24.70588
+  response: 7E904622C053F
+- expected_values:
     BOLT_TRANS_FLUID_PMP_AUX: 31.76471
   response: 7E904622C0551
 - expected_values:

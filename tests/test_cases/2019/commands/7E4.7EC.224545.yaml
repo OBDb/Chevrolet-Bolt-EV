@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     BOLT_CHARGER_AC_CTRL_V: 5.65
   response: 7EC0462454571
+- expected_values:
+    BOLT_CHARGER_AC_CTRL_V: 5.7
+  response: 7EC0462454572

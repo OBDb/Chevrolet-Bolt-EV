@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     BOLT_BAT_PACK_ST_CHG_RAW_2: 28.23529
   response: '7E90462241148'
+- expected_values:
+    BOLT_BAT_PACK_ST_CHG_RAW_2: 54.5098
+  response: 7E9046224118B

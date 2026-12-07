@@ -1,5 +1,8 @@
 command_id: 7E7.7EF.2240E1
 test_cases:
 - expected_values:
+    BOLT_BAT_PACK_TEMP_6: 10
+  response: 7EF046240E132
+- expected_values:
     BOLT_BAT_PACK_TEMP_6: 18
   response: 7EF046240E13A

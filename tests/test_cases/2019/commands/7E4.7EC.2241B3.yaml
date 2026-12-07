@@ -1,8 +1,14 @@
 command_id: 7E4.7EC.2241B3
 test_cases:
 - expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 0
+  response: 7EC056241B30000
+- expected_values:
     BOLT_CABIN_HEATER_COMMAND_W: 600
   response: 7EC056241B30258
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 1300
+  response: 7EC056241B30514
 - expected_values:
     BOLT_CABIN_HEATER_COMMAND_W: 1500
   response: 7EC056241B305DC
@@ -13,8 +19,14 @@ test_cases:
     BOLT_CABIN_HEATER_COMMAND_W: 2100
   response: 7EC056241B30834
 - expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 2300
+  response: 7EC056241B308FC
+- expected_values:
     BOLT_CABIN_HEATER_COMMAND_W: 2399
   response: 7EC056241B3095F
 - expected_values:
     BOLT_CABIN_HEATER_COMMAND_W: 2800
   response: 7EC056241B30AF0
+- expected_values:
+    BOLT_CABIN_HEATER_COMMAND_W: 3899
+  response: 7EC056241B30F3B

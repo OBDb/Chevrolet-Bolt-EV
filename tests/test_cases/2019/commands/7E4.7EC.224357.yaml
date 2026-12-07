@@ -1,6 +1,12 @@
 command_id: 7E4.7EC.224357
 test_cases:
 - expected_values:
+    BOLT_ELECTRONICS_CLT_PMP_CMD: 5.88235
+  response: 7EC046243570F
+- expected_values:
+    BOLT_ELECTRONICS_CLT_PMP_CMD: 47.45098
+  response: 7EC0462435779
+- expected_values:
     BOLT_ELECTRONICS_CLT_PMP_CMD: 48.23529
   response: 7EC046243577B
 - expected_values:

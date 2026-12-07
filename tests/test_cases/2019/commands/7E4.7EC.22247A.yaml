@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BOLT_HOOD_SWITCH: 1.56863
   response: 7EC0462247A50
+- expected_values:
+    BOLT_HOOD_SWITCH: 1.58824
+  response: 7EC0462247A51

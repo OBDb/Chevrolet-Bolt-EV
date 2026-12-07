@@ -1,14 +1,23 @@
 command_id: 7E1.7E9.22288A
 test_cases:
 - expected_values:
+    BOLT_TRANS_TQ_REQ: -94
+  response: 7E90562288A57A8
+- expected_values:
     BOLT_TRANS_TQ_REQ: -31
   response: 7E90562288A57E7
+- expected_values:
+    BOLT_TRANS_TQ_REQ: -8
+  response: 7E90562288A57FE
 - expected_values:
     BOLT_TRANS_TQ_REQ: 0
   response: 7E90562288A5806
 - expected_values:
     BOLT_TRANS_TQ_REQ: 6
   response: 7E90562288A580C
+- expected_values:
+    BOLT_TRANS_TQ_REQ: 9
+  response: 7E90562288A580F
 - expected_values:
     BOLT_TRANS_TQ_REQ: 14
   response: 7E90562288A5814

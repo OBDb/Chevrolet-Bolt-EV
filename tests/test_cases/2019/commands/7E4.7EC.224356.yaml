@@ -1,29 +1,11 @@
 command_id: 7E4.7EC.224356
 test_cases:
 - expected_values:
-    BOLT_HIGH_V_CURRENT: -35.05618
-  response: 7EC0562435600EA
+    BOLT_HIGH_V_CURRENT: 0
+  response: 7EC056243560000
 - expected_values:
-    BOLT_HIGH_V_CURRENT: 31.01124
-  response: 7EC05624356FF31
-- expected_values:
-    BOLT_HIGH_V_CURRENT: 11.08614
-  response: 7EC05624356FFB6
-- expected_values:
-    BOLT_HIGH_V_CURRENT: 7.34082
-  response: 7EC05624356FFCF
-- expected_values:
-    BOLT_HIGH_V_CURRENT: 7.19101
-  response: 7EC05624356FFD0
-- expected_values:
-    BOLT_HIGH_V_CURRENT: 7.0412
-  response: 7EC05624356FFD1
-- expected_values:
-    BOLT_HIGH_V_CURRENT: 5.8427
-  response: 7EC05624356FFD9
-- expected_values:
-    BOLT_HIGH_V_CURRENT: 2.69663
-  response: 7EC05624356FFEE
+    BOLT_HIGH_V_CURRENT: 38.05243
+  response: 7EC05624356FF02
 - expected_values:
     BOLT_HIGH_V_CURRENT: 0.74906
   response: 7EC05624356FFFB

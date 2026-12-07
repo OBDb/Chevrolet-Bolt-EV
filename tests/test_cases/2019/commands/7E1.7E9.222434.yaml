@@ -1,6 +1,9 @@
 command_id: 7E1.7E9.222434
 test_cases:
 - expected_values:
+    BOLT_AXLE_TQ_DRIVER_REQ: -798
+  response: 7E90562243454E8
+- expected_values:
     BOLT_AXLE_TQ_DRIVER_REQ: 0
   response: '7E9056224345806'
 - expected_values:
@@ -18,3 +21,6 @@ test_cases:
 - expected_values:
     BOLT_AXLE_TQ_DRIVER_REQ: 430
   response: 7E90562243459B4
+- expected_values:
+    BOLT_AXLE_TQ_DRIVER_REQ: 488
+  response: 7E90562243459EE

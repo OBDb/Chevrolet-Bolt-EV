@@ -1,6 +1,12 @@
 command_id: 7E6.7EE.22450A
 test_cases:
 - expected_values:
+    BOLT_BRAKE_MOTOR_DRIVER_2: 51
+  response: 7EE0462450A33
+- expected_values:
+    BOLT_BRAKE_MOTOR_DRIVER_2: 52
+  response: 7EE0462450A34
+- expected_values:
     BOLT_BRAKE_MOTOR_DRIVER_2: 59
   response: 7EE0462450A3B
 - expected_values:

@@ -1,6 +1,12 @@
 command_id: 7E1.7E9.221C28
 test_cases:
 - expected_values:
+    BOLT_MOTOR_INVERTER_T_2: 23
+  response: 7E904621C283F
+- expected_values:
+    BOLT_MOTOR_INVERTER_T_2: 24
+  response: 7E904621C2840
+- expected_values:
     BOLT_MOTOR_INVERTER_T_2: 32
   response: 7E904621C2848
 - expected_values:

@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     BOLT_BAT_PACK_V_LD: 341.12
   response: 7EC0562432D0290
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 345.28
+  response: 7EC0562432D0298
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 350.48
+  response: 7EC0562432D02A2
+- expected_values:
+    BOLT_BAT_PACK_V_LD: 351.52
+  response: 7EC0562432D02A4

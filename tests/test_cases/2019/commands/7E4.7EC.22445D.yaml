@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BOLT_CHARGER_PORT_LOCK: 0.72244
   response: 7EC0562445D24FD
+- expected_values:
+    BOLT_CHARGER_PORT_LOCK: 0.74197
+  response: 7EC0562445D25FD
