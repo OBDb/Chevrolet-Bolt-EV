@@ -1,6 +1,12 @@
 command_id: 7E4.7EC.221C43
 test_cases:
 - expected_values:
+    BOLT_ELECTRONICS_CLT_TEMP: 21
+  response: 7EC04621C433D
+- expected_values:
+    BOLT_ELECTRONICS_CLT_TEMP: 22
+  response: 7EC04621C433E
+- expected_values:
     BOLT_ELECTRONICS_CLT_TEMP: 30
   response: 7EC04621C4346
 - expected_values:

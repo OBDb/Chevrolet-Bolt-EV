@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     BOLT_BAT_PACK_TERMINAL_V: 340
   response: 7EF046282A3AA
+- expected_values:
+    BOLT_BAT_PACK_TERMINAL_V: 350
+  response: 7EF046282A3AF

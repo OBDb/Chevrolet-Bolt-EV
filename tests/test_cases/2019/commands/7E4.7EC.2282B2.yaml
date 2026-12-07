@@ -1,6 +1,12 @@
 command_id: 7E4.7EC.2282B2
 test_cases:
 - expected_values:
+    BOLT_CABIN_AC_LOW_SIDE_P: 193.7874
+  response: 7EC046282B247
+- expected_values:
+    BOLT_CABIN_AC_LOW_SIDE_P: 196.5168
+  response: 7EC046282B248
+- expected_values:
     BOLT_CABIN_AC_LOW_SIDE_P: 218.352
   response: 7EC046282B250
 - expected_values:

@@ -1,29 +1,11 @@
 command_id: 7E4.7EC.2241B2
 test_cases:
 - expected_values:
-    BOLT_CABIN_AC_MEAS_W: 800
-  response: 7EC056241B20320
+    BOLT_CABIN_AC_MEAS_W: 0
+  response: 7EC056241B20000
 - expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1063
-  response: 7EC056241B20427
-- expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1115
-  response: 7EC056241B2045B
-- expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1130
-  response: 7EC056241B2046A
-- expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1133
-  response: 7EC056241B2046D
-- expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1134
-  response: 7EC056241B2046E
-- expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1319
-  response: 7EC056241B20527
-- expected_values:
-    BOLT_CABIN_AC_MEAS_W: 1354
-  response: 7EC056241B2054A
+    BOLT_CABIN_AC_MEAS_W: 993
+  response: 7EC056241B203E1
 - expected_values:
     BOLT_CABIN_AC_MEAS_W: 6500
   response: 7EC056241B21964

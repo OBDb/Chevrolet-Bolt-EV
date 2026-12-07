@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BOLT_BRAKE_TQ: 0
   response: 7E90562242C0000
+- expected_values:
+    BOLT_BRAKE_TQ: 602
+  response: 7E90562242C04B4

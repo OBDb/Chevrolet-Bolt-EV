@@ -1,6 +1,18 @@
 command_id: 7E4.7EC.22801E
 test_cases:
 - expected_values:
+    BOLT_AIR_TEMP_UNFILTERED: 11
+  response: 7EC0462801E66
+- expected_values:
+    BOLT_AIR_TEMP_UNFILTERED: 12
+  response: 7EC0462801E68
+- expected_values:
+    BOLT_AIR_TEMP_UNFILTERED: 12.5
+  response: 7EC0462801E69
+- expected_values:
+    BOLT_AIR_TEMP_UNFILTERED: 13
+  response: 7EC0462801E6A
+- expected_values:
     BOLT_AIR_TEMP_UNFILTERED: 18.5
   response: 7EC0462801E75
 - expected_values:

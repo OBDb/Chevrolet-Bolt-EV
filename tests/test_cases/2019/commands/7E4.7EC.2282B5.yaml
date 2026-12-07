@@ -4,26 +4,8 @@ test_cases:
     BOLT_CABIN_AC_COMP_SPD: 0
   response: 7EC056282B50000
 - expected_values:
-    BOLT_CABIN_AC_COMP_SPD: 981
-  response: 7EC056282B503D5
-- expected_values:
-    BOLT_CABIN_AC_COMP_SPD: 984
-  response: 7EC056282B503D8
-- expected_values:
-    BOLT_CABIN_AC_COMP_SPD: 990
-  response: 7EC056282B503DE
-- expected_values:
-    BOLT_CABIN_AC_COMP_SPD: 996
-  response: 7EC056282B503E4
-- expected_values:
     BOLT_CABIN_AC_COMP_SPD: 998
   response: 7EC056282B503E6
 - expected_values:
-    BOLT_CABIN_AC_COMP_SPD: 1152
-  response: 7EC056282B50480
-- expected_values:
     BOLT_CABIN_AC_COMP_SPD: 1417
   response: 7EC056282B50589
-- expected_values:
-    BOLT_CABIN_AC_COMP_SPD: 1420
-  response: 7EC056282B5058C

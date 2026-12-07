@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     BOLT_IGN_V: 12.7
   response: 7E9046211417F
+- expected_values:
+    BOLT_IGN_V: 12.8
+  response: '7E90462114180'
+- expected_values:
+    BOLT_IGN_V: 12.9
+  response: '7E90462114181'

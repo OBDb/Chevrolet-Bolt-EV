@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.221C47
 test_cases:
 - expected_values:
+    BOLT_14V_POWER_MODULE_V: 11.9
+  response: 7E804621C4777
+- expected_values:
     BOLT_14V_POWER_MODULE_V: 12.7
   response: 7E804621C477F
+- expected_values:
+    BOLT_14V_POWER_MODULE_V: 12.8
+  response: 7E804621C4780

@@ -1,5 +1,8 @@
 command_id: 7E4.7EC.22434A
 test_cases:
 - expected_values:
+    BOLT_BAT_PACK_TEMP_MIN: 10
+  response: 7EC0462434A32
+- expected_values:
     BOLT_BAT_PACK_TEMP_MIN: 18
   response: 7EC0462434A3A

@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     BOLT_BAT_PACK_ST_CHG_RAW_3: 28.62745
   response: 7EC0462432F49
+- expected_values:
+    BOLT_BAT_PACK_ST_CHG_RAW_3: 54.5098
+  response: 7EC0462432F8B
+- expected_values:
+    BOLT_BAT_PACK_ST_CHG_RAW_3: 54.90196
+  response: 7EC0462432F8C

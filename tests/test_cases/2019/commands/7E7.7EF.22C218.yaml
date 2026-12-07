@@ -4,23 +4,8 @@ test_cases:
     BOLT_BAT_CELL_AVG_V: 3.52308
   response: 7EF0562C218B461
 - expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.54246
-  response: 7EF0562C218B55F
+    BOLT_BAT_CELL_AVG_V: 3.65934
+  response: 7EF0562C218BB5B
 - expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.54437
-  response: 7EF0562C218B578
-- expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.54559
-  response: 7EF0562C218B588
-- expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.5462
-  response: 7EF0562C218B590
-- expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.54681
-  response: 7EF0562C218B598
-- expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.5481
-  response: 7EF0562C218B5A9
-- expected_values:
-    BOLT_BAT_CELL_AVG_V: 3.54871
-  response: 7EF0562C218B5B1
+    BOLT_BAT_CELL_AVG_V: 3.66873
+  response: 7EF0562C218BBD6

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BOLT_CHARGER_LAST_CHG_HV: 20.67
   response: 7EC0562437F0813
+- expected_values:
+    BOLT_CHARGER_LAST_CHG_HV: 32.31
+  response: 7EC0562437F0C9F

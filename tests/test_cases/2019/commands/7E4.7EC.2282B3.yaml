@@ -1,29 +1,8 @@
 command_id: 7E4.7EC.2282B3
 test_cases:
 - expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.54
-  response: 7EC046282B34D
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.56
-  response: 7EC046282B34E
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.62
-  response: 7EC046282B351
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.64
-  response: 7EC046282B352
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.66
-  response: 7EC046282B353
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.7
-  response: 7EC046282B355
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.88
-  response: 7EC046282B35E
-- expected_values:
-    BOLT_CABIN_AC_LOW_SIDE_V: 1.96
-  response: 7EC046282B362
+    BOLT_CABIN_AC_LOW_SIDE_V: 1.36
+  response: 7EC046282B344
 - expected_values:
     BOLT_CABIN_AC_LOW_SIDE_V: 2.08
   response: 7EC046282B368
