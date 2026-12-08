@@ -68,7 +68,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1940"}, "freq": 5, "dbgfilter": { "years": [2018, 2021, 2022], "from": 2024 },
   "signals": [
-    {"id": "BOLT_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "BOLT_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1942"}, "freq": 0.25, "dbgfilter": { "years": [2018, 2021, 2022], "from": 2024 },
   "signals": [
