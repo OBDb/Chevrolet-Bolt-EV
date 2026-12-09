@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     BOLT_ECM_AXLE_TQ_DRIVER_REQ: 251
   response: '7E8056224345901'
+- expected_values:
+    BOLT_ECM_AXLE_TQ_DRIVER_REQ: 820
+  response: 7E8056224345B3A
