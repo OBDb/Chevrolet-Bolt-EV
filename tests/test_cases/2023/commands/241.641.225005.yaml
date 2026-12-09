@@ -1,0 +1,17 @@
+command_id: 241.641.225005
+test_cases:
+- expected_values:
+    BOLT_TP_FL_241: 228.25
+  response: '641056250050E44'
+- expected_values:
+    BOLT_TP_FL_241: 231
+  response: '641056250050E70'
+- expected_values:
+    BOLT_TP_FL_241: 233.75
+  response: 641056250050E9C
+- expected_values:
+    BOLT_TP_FL_241: 236.5
+  response: 641056250050EC8
+- expected_values:
+    BOLT_TP_FL_241: 239.25
+  response: 641056250050EF4

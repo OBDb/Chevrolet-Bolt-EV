@@ -1,0 +1,5 @@
+command_id: 241.641.224008
+test_cases:
+- expected_values:
+    BOLT_TID_RL: 2171114276
+  response: '6410762400881689324'
