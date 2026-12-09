@@ -1,0 +1,26 @@
+command_id: 241.641.225006
+test_cases:
+- expected_values:
+    BOLT_TP_FR_241: 239.25
+  response: 641056250060EF4
+- expected_values:
+    BOLT_TP_FR_241: 242
+  response: 641056250060F20
+- expected_values:
+    BOLT_TP_FR_241: 244.75
+  response: 641056250060F4C
+- expected_values:
+    BOLT_TP_FR_241: 247.5
+  response: 641056250060F78
+- expected_values:
+    BOLT_TP_FR_241: 250.25
+  response: 641056250060FA4
+- expected_values:
+    BOLT_TP_FR_241: 255.75
+  response: 641056250060FFC
+- expected_values:
+    BOLT_TP_FR_241: 258.5
+  response: '641056250061028'
+- expected_values:
+    BOLT_TP_FR_241: 261.25
+  response: '641056250061054'

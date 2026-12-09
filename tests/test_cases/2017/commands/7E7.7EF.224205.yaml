@@ -1,11 +1,8 @@
 command_id: 7E7.7EF.224205
 test_cases:
 - expected_values:
-    BOLT_HVBAT_CMU37_VOLT: 3.21309
-  response: 7EF05624205A482
-- expected_values:
-    BOLT_HVBAT_CMU37_VOLT: 3.26184
-  response: 7EF05624205A701
+    BOLT_HVBAT_CMU37_VOLT: 0
+  response: 7EF056242050000
 - expected_values:
     BOLT_HVBAT_CMU37_VOLT: 3.28122
   response: 7EF05624205A7FF
