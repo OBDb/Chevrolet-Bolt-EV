@@ -1,5 +1,9 @@
 model_year: 2017
 supported_commands_by_ecu:
+  "241":
+  - 241.641.224005:BOLT_TID_FL
+  - 241.641.224006:BOLT_TID_FR
+  - 241.641.224007:BOLT_TID_RR
   "7DF":
   - 7DF.0131
   "7E0":
