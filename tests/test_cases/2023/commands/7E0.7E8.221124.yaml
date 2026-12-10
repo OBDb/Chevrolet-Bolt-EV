@@ -4,5 +4,8 @@ test_cases:
     BOLT_ECM_BRAKE_PEDAL_POS: 81
   response: '7E80462112451'
 - expected_values:
+    BOLT_ECM_BRAKE_PEDAL_POS: 209
+  response: 7E804621124D1
+- expected_values:
     BOLT_ECM_BRAKE_PEDAL_POS: 221
   response: 7E804621124DD
