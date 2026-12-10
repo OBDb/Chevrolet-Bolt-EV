@@ -9,35 +9,35 @@
     { "hdr": "7E7",               "type": "battery" }
   ],
   "commands": [
-{ "hdr": "241", "rax": "641", "cmd": {"22": "4005"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4005"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TID_FL", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Front left tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "4006"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4006"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TID_FR", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Front right tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "4007"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4007"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TID_RR", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Rear right tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "4008"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4008"}, "freq": 3600, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TID_RL", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Rear left tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "5005"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5005"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TP_FL_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front left tire pressure"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "5006"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5006"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TP_FR_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front right tire pressure"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "5007"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5007"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TP_RR", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear right tire pressure"}
   ]},
-{ "hdr": "241", "rax": "641", "cmd": {"22": "5008"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5008"}, "freq": 15, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_TP_RL", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear left tire pressure"}
   ]},
@@ -45,7 +45,7 @@
   "signals": [
     {"id": "BOLT_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1124"}, "freq": 0.25, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1124"}, "freq": 0.25, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_ECM_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
   ]},
@@ -81,11 +81,11 @@
   "signals": [
     {"id": "BOLT_CRUISE_CTRL_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "207E"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "207E"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_IGN_POWER_MODE_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition power mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20D0"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20D0"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_IGN_INPUT_ON_OFF_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition input on/off/start"}
   ]},
@@ -105,11 +105,11 @@
   "signals": [
     {"id": "BOLT_ACTIVE_GRILLE_COLD_T", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Active grille cold temperature mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2434"}, "freq": 0.25, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2434"}, "freq": 0.25, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_ECM_AXLE_TQ_DRIVER_REQ", "path": "Engine", "fmt": { "len": 16, "max": 43001, "min": -22534, "add": -22534, "unit": "newtonMeters" }, "name": "Axle torque driver requested"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "247A"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "247A"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_HOOD_SWITCH_V2", "path": "Doors", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Hood switch"}
   ]},
@@ -117,11 +117,11 @@
   "signals": [
     {"id": "BOLT_BAT_THERMAL_7E0", "path": "Engine", "fmt": { "len": 16, "max": 131070, "mul": 2, "unit": "seconds" }, "name": "Battery thermal conditioning inactive time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2810"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2810"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_THROTTLE_POS_CALC_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "905C"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "905C"}, "freq": 1, "dbgfilter": { "years": [2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "BOLT_HOOD_POS_V2", "path": "Doors", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Hood position"}
   ]},

@@ -4,8 +4,8 @@ test_cases:
     BOLT_HVBAT_CMU86_VOLT: 3.16121
   response: 7EF05624236A1DA
 - expected_values:
-    BOLT_HVBAT_CMU86_VOLT: 3.28122
-  response: 7EF05624236A7FF
+    BOLT_HVBAT_CMU86_VOLT: 3.2031
+  response: 7EF05624236A3FF
 - expected_values:
     BOLT_HVBAT_CMU86_VOLT: 3.33997
   response: 7EF05624236AB01
