@@ -4,8 +4,8 @@ test_cases:
     BOLT_HVBAT_CMU27_VOLT: 3.19249
   response: 7EF0562419BA374
 - expected_values:
-    BOLT_HVBAT_CMU27_VOLT: 3.35935
-  response: 7EF0562419BABFF
+    BOLT_HVBAT_CMU27_VOLT: 3.2031
+  response: 7EF0562419BA3FF
 - expected_values:
     BOLT_HVBAT_CMU27_VOLT: 3.4181
   response: 7EF0562419BAF01
