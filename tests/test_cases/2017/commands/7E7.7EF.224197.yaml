@@ -7,5 +7,5 @@ test_cases:
     BOLT_HVBAT_CMU23_VOLT: 3.35935
   response: 7EF05624197ABFF
 - expected_values:
-    BOLT_HVBAT_CMU23_VOLT: 4.1812
-  response: 7EF05624197D613
+    BOLT_HVBAT_CMU23_VOLT: 4.18059
+  response: 7EF05624197D60B
