@@ -4,5 +4,5 @@ test_cases:
     BOLT_ATF_T: 8
   response: '7E90462194030'
 - expected_values:
-    BOLT_ATF_T: 44
-  response: '7E90462194054'
+    BOLT_ATF_T: 48
+  response: '7E90462194058'
