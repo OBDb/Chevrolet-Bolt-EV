@@ -7,8 +7,8 @@ test_cases:
     BOLT_HVBAT_CMU95_VOLT: 3.2031
   response: 7EF0562423FA3FF
 - expected_values:
-    BOLT_HVBAT_CMU95_VOLT: 3.33997
-  response: 7EF0562423FAB01
+    BOLT_HVBAT_CMU95_VOLT: 3.26184
+  response: 7EF0562423FA701
 - expected_values:
     BOLT_HVBAT_CMU95_VOLT: 4.17998
   response: 7EF0562423FD603
