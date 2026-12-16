@@ -7,8 +7,8 @@ test_cases:
     BOLT_HVBAT_CMU62_VOLT: 3.26184
   response: 7EF0562421EA701
 - expected_values:
-    BOLT_HVBAT_CMU62_VOLT: 3.35935
-  response: 7EF0562421EABFF
+    BOLT_HVBAT_CMU62_VOLT: 3.28122
+  response: 7EF0562421EA7FF
 - expected_values:
     BOLT_HVBAT_CMU62_VOLT: 4.17998
   response: 7EF0562421ED603
