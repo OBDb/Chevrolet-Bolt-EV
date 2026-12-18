@@ -1,8 +1,8 @@
 command_id: 7E4.7EC.2243AF
 test_cases:
 - expected_values:
-    BOLT_HVBAT_SOC_RAW: 14.47776
-  response: 7EC056243AF2510
+    BOLT_HVBAT_SOC_RAW: 14.42283
+  response: 7EC056243AF24EC
 - expected_values:
     BOLT_HVBAT_SOC_RAW: 17.57839
   response: 7EC056243AF2D00
