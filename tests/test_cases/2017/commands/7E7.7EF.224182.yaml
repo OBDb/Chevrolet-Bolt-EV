@@ -10,5 +10,5 @@ test_cases:
     BOLT_HVBAT_CMU02_VOLT: 3.4181
   response: 7EF05624182AF01
 - expected_values:
-    BOLT_HVBAT_CMU02_VOLT: 4.1812
-  response: 7EF05624182D613
+    BOLT_HVBAT_CMU02_VOLT: 4.18059
+  response: 7EF05624182D60B
