@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7E2.7EA.221940|f=2017-2018
+test_cases:
+- expected_values:
+    BOLT_DRIVE_T_7E2: -40.0
+  response: 7EA0462194000
+- expected_values:
+    BOLT_DRIVE_T_7E2: 50.0
+  response: 7EA046219405A

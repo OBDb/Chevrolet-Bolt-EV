@@ -397,6 +397,10 @@
   "signals": [
     {"id": "BOLT_IGN_V_V2", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition voltage"}
   ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1940"}, "freq": 60, "filter": { "from": 2017, "to": 2018 },
+  "signals": [
+    {"id": "BOLT_DRIVE_T_7E2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Drive unit temperature candidate"}
+  ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1942"}, "freq": 0.25,
   "signals": [
     {"id": "BOLT_OUTPUT_SHFT_SPD_V2", "path": "Movement", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "rpm" }, "name": "Output shaft speed"}
