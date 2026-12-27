@@ -1,8 +1,8 @@
 command_id: 7E4.7EC.22434F
 test_cases:
 - expected_values:
-    BOLT_HVBAT_TEMP: 12
-  response: 7EC0462434F34
+    BOLT_HVBAT_TEMP: 7
+  response: 7EC0462434F2F
 - expected_values:
     BOLT_HVBAT_TEMP: 33
   response: 7EC0462434F49
