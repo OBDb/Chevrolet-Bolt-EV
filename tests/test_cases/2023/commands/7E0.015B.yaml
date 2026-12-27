@@ -1,0 +1,8 @@
+command_id: 7E0.015B
+test_cases:
+- expected_values:
+    BAT_SOC: 96.07843
+  response: 7E803415BF5
+- expected_values:
+    BAT_SOC: 96.47059
+  response: 7E803415BF6

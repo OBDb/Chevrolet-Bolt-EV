@@ -7,5 +7,5 @@ test_cases:
     BOLT_HVBAT_CHRG_CNT: 493
   response: 7EC056243A501ED
 - expected_values:
-    BOLT_HVBAT_CHRG_CNT: 598
-  response: 7EC056243A50256
+    BOLT_HVBAT_CHRG_CNT: 795
+  response: 7EC056243A5031B
